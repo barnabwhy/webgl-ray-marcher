@@ -1,0 +1,15 @@
+body {
+    margin: 0;
+    background-color: black;
+}
+
+#glTarget {
+    background-color: black;
+}
+
+#stats {
+    position: absolute;
+    top: 0;
+    right: 0;
+    color: white;
+}
